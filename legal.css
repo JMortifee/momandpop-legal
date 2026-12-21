@@ -1,0 +1,18 @@
+/* Standalone styling for the legal pages, so they read well when hosted on their own
+   (for the Play Console privacy policy link). Inside the game, only the <main> content is
+   shown, using the game's own styles. */
+body { margin: 0; background: #f8efdc; color: #3a2c42; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; background: #fffaf0; min-height: 100vh; box-sizing: border-box; }
+h1 { font-size: 1.6em; line-height: 1.2; margin: 0.2em 0 0.1em; }
+h2 { font-size: 1.15em; margin: 1.6em 0 0.4em; }
+h3 { font-size: 1em; margin: 1.1em 0 0.3em; }
+.updated { color: #6d6170; margin-top: 0; }
+a { color: #2f7f7b; }
+.fill { background: #ffe7a6; padding: 0 3px; border-radius: 3px; }
+nav.legal-nav { margin-top: 2.5em; padding-top: 1em; border-top: 2px solid #e8dcc4; font-size: 0.95em; }
+nav.legal-nav a { margin-right: 1em; }
+@media (prefers-color-scheme: dark) {
+  body { background: #2c2335; color: #f3e9dc; } main { background: #33293d; }
+  .updated { color: #b9adc0; } a { color: #7fd1cc; } .fill { background: #6b5420; }
+  nav.legal-nav { border-color: #4a3f55; }
+}
